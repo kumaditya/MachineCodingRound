@@ -3,12 +3,14 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/DIPPrinciple/DIPPrinciple.iml" filepath="$PROJECT_DIR$/DIPPrinciple/DIPPrinciple.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DecoratorDesignPatern/DecoratorDesignPatern.iml" filepath="$PROJECT_DIR$/DecoratorDesignPatern/DecoratorDesignPatern.iml" />
       <module fileurl="file://$PROJECT_DIR$/FactoryDesignPattern/FactoryDesignPattern.iml" filepath="$PROJECT_DIR$/FactoryDesignPattern/FactoryDesignPattern.iml" />
       <module fileurl="file://$PROJECT_DIR$/HellowORLD/HelloWorld.iml" filepath="$PROJECT_DIR$/HellowORLD/HelloWorld.iml" />
       <module fileurl="file://$PROJECT_DIR$/ISPPrinciple/ISPPrinciple.iml" filepath="$PROJECT_DIR$/ISPPrinciple/ISPPrinciple.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/LLD.iml" filepath="$PROJECT_DIR$/.idea/LLD.iml" />
       <module fileurl="file://$PROJECT_DIR$/LSPPrinciple/LSPPrinciple.iml" filepath="$PROJECT_DIR$/LSPPrinciple/LSPPrinciple.iml" />
       <module fileurl="file://$PROJECT_DIR$/OCPPrinciple/OCPPrinciple.iml" filepath="$PROJECT_DIR$/OCPPrinciple/OCPPrinciple.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ObserverDesignPattern/ObserverDesignPattern.iml" filepath="$PROJECT_DIR$/ObserverDesignPattern/ObserverDesignPattern.iml" />
       <module fileurl="file://$PROJECT_DIR$/SingleResposibilityPrinciple/SingleResposibilityPrinciple.iml" filepath="$PROJECT_DIR$/SingleResposibilityPrinciple/SingleResposibilityPrinciple.iml" />
       <module fileurl="file://$PROJECT_DIR$/SingltonDesignPattern/SingltonDesignPattern.iml" filepath="$PROJECT_DIR$/SingltonDesignPattern/SingltonDesignPattern.iml" />
       <module fileurl="file://$PROJECT_DIR$/StrategyDesignPattern/StrategyDesignPattern.iml" filepath="$PROJECT_DIR$/StrategyDesignPattern/StrategyDesignPattern.iml" />
