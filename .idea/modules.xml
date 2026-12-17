@@ -2,6 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/AdaptorDesignPattern/AdaptorDesignPattern.iml" filepath="$PROJECT_DIR$/AdaptorDesignPattern/AdaptorDesignPattern.iml" />
       <module fileurl="file://$PROJECT_DIR$/DIPPrinciple/DIPPrinciple.iml" filepath="$PROJECT_DIR$/DIPPrinciple/DIPPrinciple.iml" />
       <module fileurl="file://$PROJECT_DIR$/DecoratorDesignPatern/DecoratorDesignPatern.iml" filepath="$PROJECT_DIR$/DecoratorDesignPatern/DecoratorDesignPatern.iml" />
       <module fileurl="file://$PROJECT_DIR$/FactoryDesignPattern/FactoryDesignPattern.iml" filepath="$PROJECT_DIR$/FactoryDesignPattern/FactoryDesignPattern.iml" />
