@@ -5,6 +5,7 @@
       <module fileurl="file://$PROJECT_DIR$/AdaptorDesignPattern/AdaptorDesignPattern.iml" filepath="$PROJECT_DIR$/AdaptorDesignPattern/AdaptorDesignPattern.iml" />
       <module fileurl="file://$PROJECT_DIR$/DIPPrinciple/DIPPrinciple.iml" filepath="$PROJECT_DIR$/DIPPrinciple/DIPPrinciple.iml" />
       <module fileurl="file://$PROJECT_DIR$/DecoratorDesignPatern/DecoratorDesignPatern.iml" filepath="$PROJECT_DIR$/DecoratorDesignPatern/DecoratorDesignPatern.iml" />
+      <module fileurl="file://$PROJECT_DIR$/FacadeDesignPattern/FacadeDesignPattern.iml" filepath="$PROJECT_DIR$/FacadeDesignPattern/FacadeDesignPattern.iml" />
       <module fileurl="file://$PROJECT_DIR$/FactoryDesignPattern/FactoryDesignPattern.iml" filepath="$PROJECT_DIR$/FactoryDesignPattern/FactoryDesignPattern.iml" />
       <module fileurl="file://$PROJECT_DIR$/HellowORLD/HelloWorld.iml" filepath="$PROJECT_DIR$/HellowORLD/HelloWorld.iml" />
       <module fileurl="file://$PROJECT_DIR$/ISPPrinciple/ISPPrinciple.iml" filepath="$PROJECT_DIR$/ISPPrinciple/ISPPrinciple.iml" />
